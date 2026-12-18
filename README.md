@@ -37,3 +37,20 @@ My name is Beqa Kvitsiani, I am 22 years old and I live in Tbilisi.
 - typeof firstName → string
 - typeof userAge → number
 - typeof isLearningJavaScript → boolean
+- Bill: 87
+Friends: 3
+Leftover: 0
+Each friend's share: 29
+Friends count is even: false
+Friends count is odd: true
+Can pay: false
+Number("ten"): NaN
+
+Bill: 87
+Friends: 4
+Leftover: 3
+Each friend's share: 21
+Friends count is even: true
+Friends count is odd: false
+Can pay: true
+Number("ten"): NaN
